@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>乡聚Hub - 村庄文旅赋能平台</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="乡聚Hub" class="logo-img">
+                <h1>乡聚Hub</h1>
+            </div>
+            
+            <!-- 搜索框 -->
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="搜索村庄、活动、商户...">
+                <button id="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <div class="search-results" id="search-results"></div>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="active">首页</a></li>
+                <li><a href="#features">平台价值</a></li>
+                <li><a href="#villages">合作村庄</a></li>
+                <li><a href="#activities">特色活动</a></li>
+                <li><a href="#merchants">商户联盟</a></li>
+                <li><a href="#contact">联系我们</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- 英雄区域 -->
+    <section class="hero" id="home">
+        <div class="hero-carousel">
+            <div class="carousel-slides">
+                <div class="slide active" style="background-image: url('images/hero-slide-1.jpg');">
+                    <div class="slide-content">
+                        <h2>村庄文旅赋能平台</h2>
+                        <p>以活动带流量，以文化促消费，让乡村焕发新生机</p>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('images/hero-slide-2.jpg');">
+                    <div class="slide-content">
+                        <h2>定制化活动策划</h2>
+                        <p>结合村庄特色，打造独具魅力的文旅体验</p>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('images/hero-slide-3.jpg');">
+                    <div class="slide-content">
+                        <h2>商户资源整合</h2>
+                        <p>串联在地商户，形成一体化服务网络</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="carousel-indicators">
+                <span class="indicator active"></span>
+                <span class="indicator"></span>
+                <span class="indicator"></span>
+            </div>
+        </div>
+        <div class="hero-btns">
+            <a href="#villages" class="btn">探索合作村庄</a>
+            <a href="#features" class="btn btn-outline">了解平台价值</a>
+        </div>
+    </section>
+
+    <!-- 平台价值 -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2>平台核心价值</h2>
+            <p class="section-subtitle">我们不仅是一个旅游攻略平台，更是一个专注于服务村庄文旅与个体商户的赋能型平台</p>
+            <div class="feature-grid">
+                <a href="pages/ch.html" class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>定制化活动策划</h3>
+                    <p>结合村庄独有的文化与自然风光，量身打造主题节庆、农事体验、民俗工坊等特色活动，塑造村庄文旅品牌</p>
+                    <span class="feature-link">了解更多 <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="pages/sh.html" class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>商户资源整合</h3>
+                    <p>串联村庄内的餐饮、住宿、手工艺等个体商户，形成"吃住行游购娱"一体化服务网络，共同参与活动执行</p>
+                    <span class="feature-link">了解更多 <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="pages/mt.html" class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>媒体宣传推广</h3>
+                    <p>通过短视频、社交媒体、旅游达人合作等方式，将村庄活动与特色内容推向更广泛的游客市场</p>
+                    <span class="feature-link">了解更多 <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="pages/planning.html" class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>乡村振兴赋能</h3>
+                    <p>帮助村庄讲好故事、组织资源、吸引游客，让文化变现，让乡村焕新，实现可持续乡村振兴</p>
+                    <span class="feature-link">了解更多 <i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+            
+            <!-- 价值主张 -->
+            <div class="value-proposition">
+                <div class="value-grid">
+                    <div class="value-card">
+                        <h3>对村庄与商户</h3>
+                        <ul>
+                            <li>提升经营收入与品牌价值</li>
+                            <li>增强村庄凝聚力与活力</li>
+                            <li>传承与创新地方文化</li>
+                            <li>实现可持续乡村振兴</li>
+                        </ul>
+                    </div>
+                    <div class="value-card">
+                        <h3>对游客</h3>
+                        <ul>
+                            <li>深度、有趣的乡村旅行体验</li>
+                            <li>感受真实乡村生活与文化魅力</li>
+                            <li>个性化定制的文旅活动</li>
+                            <li>一站式便捷服务体验</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 合作村庄 -->
+    <section class="villages" id="villages">
+        <div class="container">
+            <h2>合作村庄</h2>
+            <p class="section-subtitle">我们与各地特色村庄深度合作，共同打造独具魅力的文旅体验目的地</p>
+            <div class="village-grid">
+                <a href="#" class="village-card">
+                    <div class="village-img" style="background-image: url('images/village-1.jpg');">
+                        <div class="village-overlay">
+                            <h3>水墨古镇</h3>
+                            <span class="village-status">文化传承示范村</span>
+                        </div>
+                    </div>
+                    <div class="village-info">
+                        <p>明清古建筑群完整保存，传统手工艺活态传承，年度非遗文化节吸引数万游客</p>
+                        <div class="village-tags">
+                            <span class="tag">古建筑</span>
+                            <span class="tag">手工艺</span>
+                            <span class="tag">非遗文化</span>
+                        </div>
+                        <div class="village-meta">
+                            <span class="meta-item"><i class="fas fa-map-marker-alt"></i> 浙江·乌镇</span>
+                            <span class="meta-item"><i class="fas fa-users"></i> 年接待5W+</span>
+                        </div>
+                        <span class="btn btn-outline">查看合作详情</span>
+                    </div>
+                </a>
+                <a href="#" class="village-card">
+                    <div class="village-img" style="background-image: url('images/village-2.jpg');">
+                        <div class="village-overlay">
+                            <h3>稻香村</h3>
+                            <span class="village-status">农耕体验基地</span>
+                        </div>
+                    </div>
+                    <div class="village-info">
+                        <p>万亩生态稻田，完整的农耕文化体验体系，亲子研学活动的热门目的地</p>
+                        <div class="village-tags">
+                            <span class="tag">农耕体验</span>
+                            <span class="tag">有机农业</span>
+                            <span class="tag">亲子研学</span>
+                        </div>
+                        <div class="village-meta">
+                            <span class="meta-item"><i class="fas fa-map-marker-alt"></i> 江苏·周庄</span>
+                            <span class="meta-item"><i class="fas fa-users"></i> 年接待3W+</span>
+                        </div>
+                        <span class="btn btn-outline">查看合作详情</span>
+                    </div>
+                </a>
+                <a href="#" class="village-card">
+                    <div class="village-img" style="background-image: url('images/village-3.jpg');">
+                        <div class="village-overlay">
+                            <h3>山水人家</h3>
+                            <span class="village-status">生态民宿集群</span>
+                        </div>
+                    </div>
+                    <div class="village-info">
+                        <p>青山绿水间的精品民宿聚落，自然教育基地，深受都市白领和家庭游客喜爱</p>
+                        <div class="village-tags">
+                            <span class="tag">自然风光</span>
+                            <span class="tag">精品民宿</span>
+                            <span class="tag">生态教育</span>
+                        </div>
+                        <div class="village-meta">
+                            <span class="meta-item"><i class="fas fa-map-marker-alt"></i> 安徽·黄山</span>
+                            <span class="meta-item"><i class="fas fa-users"></i> 年接待4W+</span>
+                        </div>
+                        <span class="btn btn-outline">查看合作详情</span>
+                    </div>
+                </a>
+                <a href="#" class="village-card">
+                    <div class="village-img" style="background-image: url('images/village-4.jpg');">
+                        <div class="village-overlay">
+                            <h3>渔歌唱晚</h3>
+                            <span class="village-status">海滨渔村典范</span>
+                        </div>
+                    </div>
+                    <div class="village-info">
+                        <p>传统渔村转型升级，海鲜美食+渔文化体验，成为滨海旅游的新亮点</p>
+                        <div class="village-tags">
+                            <span class="tag">海滨风光</span>
+                            <span class="tag">海鲜美食</span>
+                            <span class="tag">渔村文化</span>
+                        </div>
+                        <div class="village-meta">
+                            <span class="meta-item"><i class="fas fa-map-marker-alt"></i> 福建·霞浦</span>
+                            <span class="meta-item"><i class="fas fa-users"></i> 年接待2.5W+</span>
+                        </div>
+                        <span class="btn btn-outline">查看合作详情</span>
+                    </div>
+                </a>
+                <a href="#" class="village-card">
+                    <div class="village-img" style="background-image: url('images/village-5.jpg');">
+                        <div class="village-overlay">
+                            <h3>茶香小镇</h3>
+                            <span class="village-status">茶文旅融合标杆</span>
+                        </div>
+                    </div>
+                    <div class="village-info">
+                        <p>千年茶文化深度挖掘，茶园观光+茶艺体验+茶产品销售的全产业链发展</p>
+                        <div class="village-tags">
+                            <span class="tag">茶文化</span>
+                            <span class="tag">茶园观光</span>
+                            <span class="tag">产业融合</span>
+                        </div>
+                        <div class="village-meta">
+                            <span class="meta-item"><i class="fas fa-map-marker-alt"></i> 浙江·安吉</span>
+                            <span class="meta-item"><i class="fas fa-users"></i> 年接待3.5W+</span>
+                        </div>
+                        <span class="btn btn-outline">查看合作详情</span>
+                    </div>
+                </a>
+                <a href="#" class="village-card">
+                    <div class="village-img" style="background-image: url('images/village-6.jpg');">
+                        <div class="village-overlay">
+                            <h3>草原牧歌</h3>
+                            <span class="village-status">民族文化体验地</span>
+                        </div>
+                    </div>
+                    <div class="village-info">
+                        <p>草原生态保护与民族文化传承并重，骑马射箭体验+蒙古包住宿的独特体验</p>
+                        <div class="village-tags">
+                            <span class="tag">草原风光</span>
+                            <span class="tag">民族文化</span>
+                            <span class="tag">生态旅游</span>
+                        </div>
+                        <div class="village-meta">
+                            <span class="meta-item"><i class="fas fa-map-marker-alt"></i> 内蒙古·呼伦贝尔</span>
+                            <span class="meta-item"><i class="fas fa-users"></i> 年接待4.5W+</span>
+                        </div>
+                        <span class="btn btn-outline">查看合作详情</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 特色活动 -->
+    <section class="activities" id="activities">
+        <div class="container">
+            <h2>特色活动</h2>
+            <p class="section-subtitle">我们为合作村庄策划并执行各类特色文旅活动，实现"以活动带流量"的目标</p>
+            <div class="activity-grid">
+                <a href="#" class="activity-card">
+                    <div class="activity-header">
+                        <h3>春耕文化节</h3>
+                        <span class="activity-price">稻香村专属</span>
+                    </div>
+                    <div class="activity-content">
+                        <p>春季插秧体验+农耕文化展示+农产品市集，单次活动吸引游客2000+</p>
+                        <div class="activity-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>稻香村</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>每年3-4月</span>
+                            </div>
+                        </div>
+                        <div class="activity-stats">
+                            <span class="stat-item"><i class="fas fa-users"></i> 参与游客: 2000+</span>
+                            <span class="stat-item"><i class="fas fa-store"></i> 合作商户: 25家</span>
+                        </div>
+                        <span class="btn">查看活动详情</span>
+                    </div>
+                </a>
+                <a href="#" class="activity-card">
+                    <div class="activity-header">
+                        <h3>非遗手作月</h3>
+                        <span class="activity-price">水墨古镇专属</span>
+                    </div>
+                    <div class="activity-content">
+                        <p>传统手工艺教学+非遗大师工作坊+文创产品展销，带动周边消费增长40%</p>
+                        <div class="activity-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>水墨古镇</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>每年5月</span>
+                            </div>
+                        </div>
+                        <div class="activity-stats">
+                            <span class="stat-item"><i class="fas fa-users"></i> 参与游客: 3500+</span>
+                            <span class="stat-item"><i class="fas fa-store"></i> 合作商户: 18家</span>
+                        </div>
+                        <span class="btn">查看活动详情</span>
+                    </div>
+                </a>
+                <a href="#" class="activity-card">
+                    <div class="activity-header">
+                        <h3>星空露营季</h3>
+                        <span class="activity-price">山水人家专属</span>
+                    </div>
+                    <div class="activity-content">
+                        <p>高山露营+天文观测+自然教育，成为网红打卡活动，社交媒体曝光超百万</p>
+                        <div class="activity-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>山水人家</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>每年7-8月</span>
+                            </div>
+                        </div>
+                        <div class="activity-stats">
+                            <span class="stat-item"><i class="fas fa-users"></i> 参与游客: 1500+</span>
+                            <span class="stat-item"><i class="fas fa-store"></i> 合作商户: 12家</span>
+                        </div>
+                        <span class="btn">查看活动详情</span>
+                    </div>
+                </a>
+                <a href="#" class="activity-card">
+                    <div class="activity-header">
+                        <h3>开渔美食节</h3>
+                        <span class="activity-price">渔歌唱晚专属</span>
+                    </div>
+                    <div class="activity-content">
+                        <p>开渔仪式+海鲜烹饪大赛+渔村美食品鉴，单日最高接待游客5000人</p>
+                        <div class="activity-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>渔歌唱晚</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>每年9月</span>
+                            </div>
+                        </div>
+                        <div class="activity-stats">
+                            <span class="stat-item"><i class="fas fa-users"></i> 参与游客: 8000+</span>
+                            <span class="stat-item"><i class="fas fa-store"></i> 合作商户: 30家</span>
+                        </div>
+                        <span class="btn">查看活动详情</span>
+                    </div>
+                </a>
+                <a href="#" class="activity-card">
+                    <div class="activity-header">
+                        <h3>茶文化周</h3>
+                        <span class="activity-price">茶香小镇专属</span>
+                    </div>
+                    <div class="activity-content">
+                        <p>春茶采摘+茶艺表演+茶道学习，带动茶叶销售增长60%，品牌知名度大幅提升</p>
+                        <div class="activity-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>茶香小镇</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>每年4月</span>
+                            </div>
+                        </div>
+                        <div class="activity-stats">
+                            <span class="stat-item"><i class="fas fa-users"></i> 参与游客: 2800+</span>
+                            <span class="stat-item"><i class="fas fa-store"></i> 合作商户: 15家</span>
+                        </div>
+                        <span class="btn">查看活动详情</span>
+                    </div>
+                </a>
+                <a href="#" class="activity-card">
+                    <div class="activity-header">
+                        <h3>那达慕文化节</h3>
+                        <span class="activity-price">草原牧歌专属</span>
+                    </div>
+                    <div class="activity-content">
+                        <p>传统那达慕大会+蒙古族文化体验+草原音乐节，成为区域性文化旅游品牌</p>
+                        <div class="activity-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>草原牧歌</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>每年8月</span>
+                            </div>
+                        </div>
+                        <div class="activity-stats">
+                            <span class="stat-item"><i class="fas fa-users"></i> 参与游客: 10000+</span>
+                            <span class="stat-item"><i class="fas fa-store"></i> 合作商户: 40家</span>
+                        </div>
+                        <span class="btn">查看活动详情</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 商户联盟 -->
+    <section class="merchants" id="merchants">
+        <div class="container">
+            <h2>商户联盟</h2>
+            <p class="section-subtitle">我们整合村庄优质商户资源，共同为游客提供"吃住行游购娱"一体化服务</p>
+            <div class="merchant-grid">
+                <a href="#" class="merchant-card">
+                    <div class="merchant-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>农家乐</h3>
+                    <p>地道农家菜，乡村美食体验，活动期间客流增长显著</p>
+                    <span class="merchant-link">查看合作案例 <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="#" class="merchant-card">
+                    <div class="merchant-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3>特色民宿</h3>
+                    <p>舒适住宿体验，参与活动策划，提升入住率和口碑</p>
+                    <span class="merchant-link">查看合作案例 <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="#" class="merchant-card">
+                    <div class="merchant-icon">
+                        <i class="fas fa-hands"></i>
+                    </div>
+                    <h3>手工作坊</h3>
+                    <p>传统工艺传承，文创产品开发，参与活动教学体验</p>
+                    <span class="merchant-link">查看合作案例 <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="#" class="merchant-card">
+                    <div class="merchant-icon">
+                        <i class="fas fa-shopping-basket"></i>
+                    </div>
+                    <h3>农产品店</h3>
+                    <p>有机农产品销售，参与市集活动，品牌知名度提升</p>
+                    <span class="merchant-link">查看合作案例 <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="#" class="merchant-card">
+                    <div class="merchant-icon">
+                        <i class="fas fa-bicycle"></i>
+                    </div>
+                    <h3>户外装备</h3>
+                    <p>骑行徒步装备租赁，为户外活动提供专业支持</p>
+                    <span class="merchant-link">查看合作案例 <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="#" class="merchant-card">
+                    <div class="merchant-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>摄影服务</h3>
+                    <p>乡村风光摄影跟拍，为活动提供影像记录服务</p>
+                    <span class="merchant-link">查看合作案例 <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="#" class="merchant-card">
+                    <div class="merchant-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>交通服务</h3>
+                    <p>乡村专线接送，为游客提供便捷的交通解决方案</p>
+                    <span class="merchant-link">查看合作案例 <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="#" class="merchant-card">
+                    <div class="merchant-icon">
+                        <i class="fas fa-first-aid"></i>
+                    </div>
+                    <h3>医疗服务</h3>
+                    <p>乡村医疗急救服务，保障活动期间游客安全</p>
+                    <span class="merchant-link">查看合作案例 <i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+            
+            <!-- 合作成果展示 -->
+            <div class="cooperation-results">
+                <h3>合作成果展示</h3>
+                <div class="results-grid">
+                    <div class="result-item">
+                        <div class="result-number">150+</div>
+                        <div class="result-text">合作商户数量</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-number">40%</div>
+                        <div class="result-text">平均客流增长</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-number">60%</div>
+                        <div class="result-text">商户收入提升</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-number">25+</div>
+                        <div class="result-text">成功活动案例</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>关于我们</h3>
+                    <p>乡聚Hub是一个专注于服务村庄文旅与个体商户的赋能型平台，通过策划特色活动、整合村庄资源、联动在地商户，打造独具魅力的乡村文旅体验。</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-douyin"></i></a>
+                        <a href="#"><i class="fab fa-xiaohongshu"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>快速链接</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">首页</a></li>
+                        <li><a href="#features">平台价值</a></li>
+                        <li><a href="#villages">合作村庄</a></li>
+                        <li><a href="#activities">特色活动</a></li>
+                        <li><a href="#merchants">商户联盟</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>合作咨询</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 浙江省杭州市临安区</li>
+                        <li><i class="fas fa-phone"></i> 000-123-4567</li>
+                        <li><i class="fas fa-envelope"></i> 123456@xiangjuhub.com</li>
+                        <li><i class="fas fa-clock"></i> 周一至周五 9:00-18:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 乡聚Hub - 村庄文旅赋能平台. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/carousel.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
